@@ -1,0 +1,21 @@
+# Artifacts
+dist/
+*.tar
+*.wsl
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
